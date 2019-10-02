@@ -45,7 +45,7 @@ Priklad pouziti knihovny (napr. `ctios.py`):
    co.query()
 ```
 
-Verze 1:
+### Verze 1
 
 ```
 class CtiOs:
@@ -72,7 +72,7 @@ class CtiOs:
       # ...
 ```
 
-Verze 2:
+### Verze 2
 
 ```
 co = CtiOsDb('u1', 'u2', 'data.db')
