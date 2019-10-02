@@ -1,5 +1,5 @@
 ```
-bin\ctios.py
+bin/ctios.py
 ctios/__init__.py
 ```
 
