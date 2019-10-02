@@ -1,3 +1,8 @@
+```
+bin\ctios.py
+ctios/__init__.py
+```
+
 ## CLI
 
 Krok 1:
@@ -25,6 +30,8 @@ Priklad pouziti knihovny (napr. `ctios.py`):
 ```
    pos = [...]
  
+   from ctios import CtiOs
+
    co = CtiOs('u1', 'p1')
 
    # zadani vstupu (volitelne)
