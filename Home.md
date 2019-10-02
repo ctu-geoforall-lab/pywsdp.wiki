@@ -17,3 +17,5 @@ Krok 2:
 * vyzadani hesla ze standardniho vstupu, pokud neni zadana volba `--passwd`
 * `--vfk data.vfk` misto `--db data.db`
 * pri volbe `--limit` zkontrolovat, zda posidenti existuji v databazi
+
+## Knihovna
