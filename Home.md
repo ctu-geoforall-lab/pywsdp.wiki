@@ -20,17 +20,19 @@ Krok 2:
 
 ## Knihovna
 
+Priklad pouziti knihovny (napr. `ctios.py`):
+
 ```
    pos = [...]
  
-   co = ctios('u1', 'p1')
+   co = CtiOs('u1', 'p1')
 
    # zadani vstupu (volitelne)
-   co.set_posidents(pos)
-   # co.set_posidents_from_file('soubor.txt')
+   co.setPosidents(pos)
+   # co.setPosidentsFromFile('soubor.txt')
 
    # zadani vystupu
-   co.set_db('data.db')   
+   co.setDb('data.db')   
    
    # poslat dotaz
    co.query()
@@ -39,16 +41,16 @@ Krok 2:
 Verze 1:
 
 ```
-class ctios:
+class CtiOs:
     # konstruktor
     def __init__(self, user, passwd)
        self.user = user
        ...
 
-    def set_posidents(self, pos):
+    def setPosidents(self, pos):
        self.posidents = pos
 
-    def set_db(self, db):
+    def setDb(self, db):
        self.db = db
        # kdyz je definovan self.posidents, tak provest kontrolu
 
@@ -62,3 +64,22 @@ class ctios:
    def _funkce(self):
       # ...
 ```
+
+Verze 2:
+
+```
+co = CtiOsDb('u1', 'u2', 'data.db')
+# co.setPosidents(pos)
+# co.setPosidentsFromFile('soubor.txt')
+co.query()
+```
+
+```
+class CtiOsBase:
+   ...
+   def query(self):
+     ...
+
+class CtiOsDb(CtiOsBase):
+   def __init__(self, user, password, db)
+      ...
