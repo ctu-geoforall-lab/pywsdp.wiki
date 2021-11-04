@@ -1,3 +1,4 @@
+## Krok 1 - generovat sestavu
 ```py
 gen = genererujCenoveUdajeDleKU()
 gen.paramaters = { 'ku': 73892, 'rok': 2020, 'mesic_od': 1, 'mesic_do': 3 }
@@ -5,6 +6,11 @@ gen.paramaters = { 'ku': 73892, 'rok': 2020, 'mesic_od': 1, 'mesic_do': 3 }
 @property
 def parameters(self):
    ...
+
+@property
+def id(self):
+   ... parse xml and return id
+```
 
 # or
 gen.get_paramaters_from_file('params.json')
@@ -15,6 +21,12 @@ gen.get_paramaters_from_file('params.json')
 'mesic_od: 1,
 'mesic_do: 2
 }
+```
+
+## Krok 2 - seznam sestav
+
+```py
+sez = seznamSestav(gen.id)
 ```
 
 ## ctios
