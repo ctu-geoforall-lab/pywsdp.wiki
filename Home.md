@@ -73,7 +73,22 @@ cti.write_output("/cesta/k/souboru.csv")
 gen = genererujCenoveUdajeDleKU(username, passwd)
 gen.paramaters = { 'ku': 73892, 'rok': 2020, 'mesic_od': 1, 'mesic_do': 3 }
 
-gen.process()
+stav1 = gen.seznamSestav() # -> self._id
+
+# a. zauctovat
+
+stav2 = gen.vratSestavu()
+gen.write_output("...")
+gen.smazSestavu()
+
+# b. nezauctovat
+gen.smazSestavu()
+
+def __del__(self):
+   if not_deleted:
+       self.smazSestavu()
+```
+
 
 gen.wrote_output("/cesta/k/adresari")
 ```
