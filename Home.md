@@ -10,7 +10,6 @@ def parameters(self):
 @property
 def id(self):
    ... parse xml and return id
-```
 
 # or
 gen.get_paramaters_from_file('params.json')
