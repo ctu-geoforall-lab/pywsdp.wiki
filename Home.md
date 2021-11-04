@@ -23,7 +23,7 @@ id = gen.process() # -> raise exception on error
 ## Krok 2 - seznam sestav
 
 ```py
-sez = seznamSestav(id) -> raise exception on invalid id (?)
+sez = seznamSestav(username, passwd, id) -> raise exception on invalid id (?)
 stav = sez.process() # -> raise exception on error
 print(stav) # pouze pro informaci
 ```
@@ -31,7 +31,7 @@ print(stav) # pouze pro informaci
 ## Krok 3 - vrat sestav
 
 ```py
-vrat = vratSestavu(id)
+vrat = vratSestavu(username, passwd, id)
 stav = vrat.process()
 print(stav)
 vrat.write_output("/cesta/k/adresari") -> /cesta/k/adresari/id.zip
