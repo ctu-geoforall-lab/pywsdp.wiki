@@ -1,6 +1,6 @@
 ## Krok 1 - generovat sestavu
 ```py
-gen = genererujCenoveUdajeDleKU()
+gen = genererujCenoveUdajeDleKU(username, passwd)
 gen.paramaters = { 'ku': 73892, 'rok': 2020, 'mesic_od': 1, 'mesic_do': 3 }
 
 @property
