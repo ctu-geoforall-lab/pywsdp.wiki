@@ -37,6 +37,14 @@ print(stav)
 vrat.write_output("/cesta/k/adresari") -> /cesta/k/adresari/id.zip
 ```
 
+## Krok 4 - smaz sestavu
+
+```py
+smaz = smaztSestavu(username, passwd, id)
+stav = smaz.process()
+print(stav)
+```
+
 ## ctios
 
 Note 1: input
