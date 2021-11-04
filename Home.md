@@ -89,6 +89,3 @@ def __del__(self):
        self.smazSestavu()
 ```
 
-
-gen.wrote_output("/cesta/k/adresari")
-```
