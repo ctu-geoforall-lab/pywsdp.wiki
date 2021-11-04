@@ -66,3 +66,14 @@ cti = CtiOsCsv(user, passwd)
 ...
 cti.write_output("/cesta/k/souboru.csv")
 ```
+
+# Varianta 2
+
+```py
+gen = genererujCenoveUdajeDleKU(username, passwd)
+gen.paramaters = { 'ku': 73892, 'rok': 2020, 'mesic_od': 1, 'mesic_do': 3 }
+
+gen.process()
+
+gen.wrote_output("/cesta/k/adresari")
+```
