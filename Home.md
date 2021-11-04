@@ -20,12 +20,14 @@ gen.get_paramaters_from_file('params.json')
 'mesic_od: 1,
 'mesic_do: 2
 }
+
+gen.process() # -> raise exception on error
 ```
 
 ## Krok 2 - seznam sestav
 
 ```py
-sez = seznamSestav(gen.id)
+sez = seznamSestav(gen.id) -> raise exception on invalid id
 ```
 
 ## ctios
