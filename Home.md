@@ -9,7 +9,7 @@ def parameters(self):
 
 @property
 def id(self):
-   ... parse xml and return id
+   return self._id # or raise exception
 
 # or
 gen.get_paramaters_from_file('params.json')
