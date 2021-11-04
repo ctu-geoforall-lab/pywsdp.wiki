@@ -1,3 +1,5 @@
+# Varianta 1
+
 ## Krok 1 - generovat sestavu
 ```py
 gen = genererujCenoveUdajeDleKU(username, passwd)
