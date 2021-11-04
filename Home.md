@@ -42,7 +42,7 @@ vrat.write_output("/cesta/k/adresari") -> /cesta/k/adresari/id_mesic.csv
 ## Krok 4 - smaz sestavu
 
 ```py
-smaz = smaztSestavu(username, passwd, id)
+smaz = smazSestavu(username, passwd, id)
 stav = smaz.process()
 print(stav)
 ```
