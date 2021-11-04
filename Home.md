@@ -36,7 +36,7 @@ print(stav) # pouze pro informaci
 vrat = vratSestavu(username, passwd, id)
 stav = vrat.process()
 print(stav)
-vrat.write_output("/cesta/k/adresari") -> /cesta/k/adresari/id.zip
+vrat.write_output("/cesta/k/adresari") -> /cesta/k/adresari/id_mesic.csv
 ```
 
 ## Krok 4 - smaz sestavu
