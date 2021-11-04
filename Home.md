@@ -7,7 +7,7 @@ def parameters(self):
    ...
 
 # or
-gen.paramaters_from_file('params.json')
+gen.get_paramaters_from_file('params.json')
 
 {
 'ku': 73892,
